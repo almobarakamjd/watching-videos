@@ -1,0 +1,32 @@
+﻿@model IEnumerable<Category>
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Category list</h1>
+
+<a asp-action="Create" class="btn btn-primary">انشئ كاتيجوري</a>
+<table class="table teble-border">
+    <tr>
+        <td>ID</td>
+        <td>Name</td>
+        <td>descreption</td>
+        <td>التعديل</td>
+        <td>الحذف</td>
+    </tr>
+    @foreach (var things in Model)
+    {
+        <tr>
+            <td>@things.Id</td>
+            <td>@things.Name</td>
+            <td>@things.Description</td>
+      <td> <a asp-action="Edit" asp-route-id="@things.Id" class="btn btn-outline-info">تعديل</a> </td>
+   <td>    <form action="Delete" method="post" style="hidden:inline;">
+       <input type="hidden" name="name" value="@things.Id" />
+                    <button type="submit" class="btn btn-outline-danger" onclick="return confirm('ما تعملشي كده بقى')">حذف</button>
+                </form>
+            </td>
+        </tr>
+    }
+
+</table>

@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Acer\\source\\repos\\mvc_new\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{06404420-AF60-437B-B8CA-F615EAEF44C8}|mvc_new\\mvc_new.csproj|c:\\users\\acer\\source\\repos\\mvc_new\\mvc_new\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06404420-AF60-437B-B8CA-F615EAEF44C8}|mvc_new\\mvc_new.csproj|solutionrelative:mvc_new\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06404420-AF60-437B-B8CA-F615EAEF44C8}|mvc_new\\mvc_new.csproj|c:\\users\\acer\\source\\repos\\mvc_new\\mvc_new\\migrations\\20250902215851_one.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06404420-AF60-437B-B8CA-F615EAEF44C8}|mvc_new\\mvc_new.csproj|solutionrelative:mvc_new\\migrations\\20250902215851_one.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06404420-AF60-437B-B8CA-F615EAEF44C8}|mvc_new\\mvc_new.csproj|c:\\users\\acer\\source\\repos\\mvc_new\\mvc_new\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06404420-AF60-437B-B8CA-F615EAEF44C8}|mvc_new\\mvc_new.csproj|solutionrelative:mvc_new\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06404420-AF60-437B-B8CA-F615EAEF44C8}|mvc_new\\mvc_new.csproj|c:\\users\\acer\\source\\repos\\mvc_new\\mvc_new\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06404420-AF60-437B-B8CA-F615EAEF44C8}|mvc_new\\mvc_new.csproj|solutionrelative:mvc_new\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06404420-AF60-437B-B8CA-F615EAEF44C8}|mvc_new\\mvc_new.csproj|c:\\users\\acer\\source\\repos\\mvc_new\\mvc_new\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06404420-AF60-437B-B8CA-F615EAEF44C8}|mvc_new\\mvc_new.csproj|solutionrelative:mvc_new\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06404420-AF60-437B-B8CA-F615EAEF44C8}|mvc_new\\mvc_new.csproj|c:\\users\\acer\\source\\repos\\mvc_new\\mvc_new\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06404420-AF60-437B-B8CA-F615EAEF44C8}|mvc_new\\mvc_new.csproj|solutionrelative:mvc_new\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06404420-AF60-437B-B8CA-F615EAEF44C8}|mvc_new\\mvc_new.csproj|c:\\users\\acer\\source\\repos\\mvc_new\\mvc_new\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{06404420-AF60-437B-B8CA-F615EAEF44C8}|mvc_new\\mvc_new.csproj|solutionrelative:mvc_new\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06404420-AF60-437B-B8CA-F615EAEF44C8}|mvc_new\\mvc_new.csproj|c:\\users\\acer\\source\\repos\\mvc_new\\mvc_new\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06404420-AF60-437B-B8CA-F615EAEF44C8}|mvc_new\\mvc_new.csproj|solutionrelative:mvc_new\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06404420-AF60-437B-B8CA-F615EAEF44C8}|mvc_new\\mvc_new.csproj|c:\\users\\acer\\source\\repos\\mvc_new\\mvc_new\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06404420-AF60-437B-B8CA-F615EAEF44C8}|mvc_new\\mvc_new.csproj|solutionrelative:mvc_new\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06404420-AF60-437B-B8CA-F615EAEF44C8}|mvc_new\\mvc_new.csproj|c:\\users\\acer\\source\\repos\\mvc_new\\mvc_new\\mvc_new.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{06404420-AF60-437B-B8CA-F615EAEF44C8}|mvc_new\\mvc_new.csproj|solutionrelative:mvc_new\\mvc_new.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\mvc_new\\mvc_new\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "mvc_new\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\mvc_new\\mvc_new\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "mvc_new\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T22:34:54.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\mvc_new\\mvc_new\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "mvc_new\\Views\\Categories\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\mvc_new\\mvc_new\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "mvc_new\\Views\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T22:18:05.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\mvc_new\\mvc_new\\Views\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "mvc_new\\Views\\Categories\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\mvc_new\\mvc_new\\Views\\Categories\\Create.cshtml",
+              "RelativeToolTip": "mvc_new\\Views\\Categories\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T21:51:02.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\mvc_new\\mvc_new\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "mvc_new\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\mvc_new\\mvc_new\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "mvc_new\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAACAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T22:01:00.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20250902215851_one.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\mvc_new\\mvc_new\\Migrations\\20250902215851_one.cs",
+              "RelativeDocumentMoniker": "mvc_new\\Migrations\\20250902215851_one.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\mvc_new\\mvc_new\\Migrations\\20250902215851_one.cs",
+              "RelativeToolTip": "mvc_new\\Migrations\\20250902215851_one.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAADEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T21:58:51.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\mvc_new\\mvc_new\\appsettings.json",
+              "RelativeDocumentMoniker": "mvc_new\\appsettings.json",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\mvc_new\\mvc_new\\appsettings.json",
+              "RelativeToolTip": "mvc_new\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-02T21:44:12.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "employee.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\mvc_new\\mvc_new\\Models\\employee.cs",
+              "RelativeDocumentMoniker": "mvc_new\\Models\\employee.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\mvc_new\\mvc_new\\Models\\employee.cs",
+              "RelativeToolTip": "mvc_new\\Models\\employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T21:42:55.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\mvc_new\\mvc_new\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "mvc_new\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\mvc_new\\mvc_new\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "mvc_new\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T21:41:51.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\mvc_new\\mvc_new\\Program.cs",
+              "RelativeDocumentMoniker": "mvc_new\\Program.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\mvc_new\\mvc_new\\Program.cs",
+              "RelativeToolTip": "mvc_new\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T21:38:08.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "mvc_new.csproj",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\mvc_new\\mvc_new\\mvc_new.csproj",
+              "RelativeDocumentMoniker": "mvc_new\\mvc_new.csproj",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\mvc_new\\mvc_new\\mvc_new.csproj",
+              "RelativeToolTip": "mvc_new\\mvc_new.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-02T21:38:01.619Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
